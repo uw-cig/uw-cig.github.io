@@ -64,6 +64,23 @@
     - BS
     - MS
 
+- title: Agentic AI for Computational Imaging
+  semester: Spring 2027
+  mentors:
+    - Chicago Park
+    - Ulugbek S. Kamilov
+  description: >-
+    Recent advances in agentic AI offer new opportunities for solving 
+    challenging problems in computational imaging. This project explores 
+    the integration of AI agents with generative models and imaging physics. 
+    Our goal is to develop intelligent computational imaging methods that 
+    improve the efficiency, robustness, and reliability of image reconstruction.
+  status: available
+  media: agentic-ai.mp4
+  level:
+    - BS
+    - MS
+
 - title: Neural Operators for Computational Microscopy
   semester: Spring 2027
   mentors:
@@ -77,6 +94,24 @@
     scalable reconstruction methods for three-dimensional optical microscopy.
   status: available
   media: neural-operators-computational-microscopy.mp4
+  level:
+    - BS
+    - MS
+
+- title: One-Step Generative Modeling for Computational Imaging
+  semester: Spring 2027
+  mentors:
+    - Edward Chandler
+    - Ulugbek S. Kamilov
+  description: >-
+    Generative models offer a powerful framework for solving imaging 
+    inverse problems, but their iterative nature often limits computational 
+    efficiency. This project explores generative flow models for reconstructing 
+    images from incomplete and noisy measurements in a single step. 
+    Our goal is to develop fast, accurate, and uncertainty-aware 
+    reconstruction methods for computational imaging.
+  status: available
+  media: generative-flow.mp4
   level:
     - BS
     - MS
