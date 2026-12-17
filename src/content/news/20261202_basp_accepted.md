@@ -10,5 +10,5 @@ Four abstracts accepted to [Biomedical and Astronomical Signal Processing (BASP)
 
 * [Ulugbek Kamilov](https://kamilov.io/) will present [Flow-based Imaging via Regularized Minimization](https://wustl-cig.github.io/firmwww/)
 * [Xiao Shi](https://xiaoshi2610.github.io) will present [Out-of-distribution Detection Using Posterior Covariance in Diffusion Models](https://wustl-cig.github.io/eigenscorewww/)
-* [Edward Chandler](https://edchandler00.github.io/) will present [One-Step Posterior Sampling for Imaging Inverse Problems](https://wustl-cig.github.io/snapwww/)
+* [Edward Chandler](https://edchandler00.github.io/) will present [One-Step Posterior Sampling for Noisy Inverse Problems](https://wustl-cig.github.io/snapwww/)
 * [Chicago Park](https://chicagopark.github.io/) will present [Stochastic Generative Plug-and-Play Priors](https://cig.ece.wisc.edu/sgpnp_page/)

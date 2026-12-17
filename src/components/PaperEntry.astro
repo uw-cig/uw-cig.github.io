@@ -16,6 +16,9 @@ const SHOWN_AUTHORS = 3;
 // "A and B", "A, B, and C"
 const separator = (i: number, n: number) => (i === n - 1 ? "" : n === 2 ? " and " : i === n - 2 ? ", and " : ", ");
 
+// An asterisk after each of the first `equal` authors (equal contribution).
+const mark = (i: number) => (paper.equal !== undefined && i < paper.equal ? "*" : "");
+
 const known = venue !== undefined;
 const badgeColor = venue?.color ?? (known ? "var(--color-accent)" : "var(--color-muted)");
 
@@ -98,9 +101,10 @@ const buttonClass =
 				paper.authors.length > MAX_AUTHORS ? (
 					<>
 						<span data-authors-short>
-							{paper.authors.slice(0, SHOWN_AUTHORS).map((name) => (
+							{paper.authors.slice(0, SHOWN_AUTHORS).map((name, i) => (
 								<>
 									{name === HIGHLIGHT ? <strong>{name}</strong> : name}
+									{mark(i)}
 									{", "}
 								</>
 							))}
@@ -112,6 +116,7 @@ const buttonClass =
 							{paper.authors.map((name, i, all) => (
 								<>
 									{name === HIGHLIGHT ? <strong>{name}</strong> : name}
+									{mark(i)}
 									{separator(i, all.length)}
 								</>
 							))}
@@ -121,12 +126,15 @@ const buttonClass =
 					paper.authors.map((name, i, all) => (
 						<>
 							{name === HIGHLIGHT ? <strong>{name}</strong> : name}
+							{mark(i)}
 							{separator(i, all.length)}
 						</>
 					))
 				)
 			}
 		</p>
+
+		{paper.equal !== undefined && <p class="mt-0.5 text-xs text-muted">* Equal contribution</p>}
 
 		<p class="mt-1 text-sm text-muted">
 			{paper.venue && <em>{paper.venue}</em>}

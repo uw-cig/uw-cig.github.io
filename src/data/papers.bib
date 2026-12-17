@@ -1,28 +1,11 @@
+% Publications for the website, parsed by src/loaders/bibtex.ts.
+%
+% Site-only fields (left out of the BibTeX visitors copy):
+%   equal={N}   the first N authors contributed equally; each gets an
+%               asterisk and the entry shows "* Equal contribution"
+%               [optional, a whole number from 2 to the author count]
+
 --- Preprints
-@article{Shoushtari.etal2026b,
-  bibtex_show={true},
-  author={Shoushtari, S. and Chandler, E. P. and Shi, X. and Kamilov, U. S.},
-  journal={arXiv:2609.34071},
-  title={SNaP: One-Step Posterior Sampling for Noisy Inverse Problems},
-  year={2026},
-  abbr={arXiv},
-  website={https://wustl-cig.github.io/snapwww/},
-  code={https://github.com/wustl-cig/SNaP},
-  arxiv={2609.34071}
-}
-
-@article{Shoushtari.etal2026c,
-  bibtex_show={true},
-  author={Shoushtari, S. and Chandler, E. P. and Shi, X. and Kamilov, U. S.},
-  journal={arXiv:2609.12953},
-  title={FIRM: Flow-based Imaging via Regularized Minimization},
-  year={2026},
-  abbr={arXiv},
-  website={https://wustl-cig.github.io/firmwww/},
-  code={https://github.com/wustl-cig/FIRM},
-  arxiv={2609.12953}
-}
-
 @article{Park.etal2026c,
   bibtex_show={true},
   author={Park, C. Y. and Mao, J. and Xu, X. and Kass-Hout, T. and Kamilov, U. S. and Xiao, C.},
@@ -38,6 +21,7 @@
 @article{Shi.etal2026,
   bibtex_show={true},
   author={Shi, X. and Chandler, E. P. and Park, C. Y. and Shoushtari, S. and Kamilov, U. S.},
+  equal={2},
   journal={arXiv:2606.22696},
   title={NullFlow: One-Step Generative Reconstruction},
   year={2026},
@@ -49,6 +33,7 @@
 @article{Gan.etal2026,
   bibtex_show={true},
   author={Gan, W. and Wang, X. and Wang, T. and Wang, W. and Ying, C. and Hu, Y. and Chen, Y. and An, H. and Kamilov, U. S.},
+  equal={2},
   journal={arXiv:2602.08249},
   title={A Unified Framework for Multimodal Image Reconstruction and Synthesis using Denoising Diffusion Models},
   year={2026},
@@ -58,6 +43,32 @@
 
 
 --- 2027
+-- selective conference
+@inproceedings{Shoushtari.etal2027,
+  bibtex_show={true},
+  author={Shoushtari, S. and Chandler, E. P. and Shi, X. and Kamilov, U. S.},
+  equal={2},
+  booktitle={Int. Conf. Learn. Represent. (ICLR)},
+  title={SNaP: One-Step Posterior Sampling for Noisy Inverse Problems},
+  year={2027},
+  abbr={ICLR},
+  website={https://wustl-cig.github.io/snapwww/},
+  code={https://github.com/wustl-cig/SNaP},
+  arxiv={2609.34071}
+}
+
+@inproceedings{Shoushtari.etal2027a,
+  bibtex_show={true},
+  author={Shoushtari, S. and Chandler, E. P. and Shi, X. and Kamilov, U. S.},
+  booktitle={Int. Conf. Learn. Represent. (ICLR)},
+  title={FIRM: Flow-based Imaging via Regularized Minimization},
+  year={2027},
+  abbr={ICLR},
+  website={https://wustl-cig.github.io/firmwww/},
+  code={https://github.com/wustl-cig/FIRM},
+  arxiv={2609.12953}
+}
+
 -- journal
 @article{Park.etal2027,
   bibtex_show={true},
@@ -111,6 +122,7 @@
 @article{Hu.etal2026,
   bibtex_show={true},
   author={Hu, Y. and Peng, A. and Gan, W. and Kamilov, U. S.},
+  equal={2},
   journal={IEEE Trans. Comput. Imag.},
   title={{ADOBI}: {A}daptive Diffusion Bridge For Blind Inverse Problems with Application to MRI Reconstruction},
   year={2026},
@@ -296,6 +308,7 @@
 @article{Park.etal2025b,
   bibtex_show={true},
   author={Park, C. Y. and Gan, W. and Zou, Z. and Hu, Y. and Sun, Z. and Kamilov, U. S.},
+  equal={2},
   journal={J. Math. Imaging Vis.},
   title={Efficient Model-Based Deep Learning via Network Pruning and Fine-Tuning},
   year={2025},
@@ -453,6 +466,7 @@
 @inproceedings{Zou.etal2025,
   bibtex_show={true},
   author={Zou, Z. and Liu, J. and Shoushtari, S. and Wang, Y. and Gan, W. and Kamilov, U. S.},
+  equal={2},
   booktitle={IEEE/CVF Wint. Conf. on Appli. of Comp. Vis. (WACV)},
   title={FLAIR: A Conditional Diffusion Framework with Applications to Face Video Restoration},
   year={2025},
@@ -524,6 +538,7 @@
   bibtex_show={true},
   selected={true},
   author={Shoushtari, S. and Liu, J. and Chandler, E. and Asif, M. S. and Kamilov, U. S.},
+  equal={2},
   booktitle={Int. Conf. Machine Learning (ICML)},
   title={Prior Mismatch and Adaptation in PnP-ADMM with a Nonconvex Convergence Analysis},
   year={2024},
@@ -553,6 +568,7 @@
   bibtex_show={true},
   selected={true},
   author={Hu, J. and Gan, W. and Sun, Z. and An, H. and Kamilov, U. S.},
+  equal={2},
   booktitle={Int. Conf. Learn. Represent. (ICLR)},
   title={A Plug-and-Play Image Registration Network},
   year={2024},
@@ -581,6 +597,7 @@
 @article{Hu.etal2024a,
   bibtex_show={true},
   author={Hu, Y. and Gan, W. and Ying, C. and Wang, T. and Eldeniz, C. and Liu, J. and Chen, Y. and An, H. and Kamilov, U. S.},
+  equal={2},
   journal={Magn. Reson. Med.},
   title={SPICER: Self-Supervised Learning for MRI with Automatic Coil Sensitivity Estimation and Reconstruction},
   volume={92},
@@ -725,6 +742,7 @@
 @article{Zou.etal2023,
   bibtex_show={true},
   author={Zou, Z. and Liu, J. and Wohlberg, B. and Kamilov, U. S.},
+  equal={2},
   journal={IEEE Open J. Signal Process.},
   title={Deep Equilibrium Learning of Explicit Regularizers for Imaging Inverse Problems},
   volume={4},
@@ -813,6 +831,7 @@
 @inproceedings{Park.etal2023,
   bibtex_show={true},
   author={Park, C. and Shoushtari, S. and Gan, W. and Kamilov, U. S.},
+  equal={2},
   booktitle={IEEE Int. Workshop on Computational Advances in Multi-Sensor Adaptive Process. (CAMSAP)},
   title={Overcoming Distribution Shifts in Plug-And-Play Methods With Test-Time Training},
   year={2023},
@@ -842,6 +861,7 @@
 @inproceedings{Shoushtari.etal2023,
   bibtex_show={true},
   author={Shoushtari, S. and Liu, J. and Kamilov, U. S.},
+  equal={2},
   booktitle={57th Asilomar Conf. Signals, Systems, & Computers},
   title={Diffusion Models for Phase Retrieval in Computational Imaging},
   year={2023},
@@ -868,6 +888,7 @@
 @inproceedings{Hu.etal2023,
   bibtex_show={true},
   author={Hu, J. and Shoushtari, S. and Zou, Z. and Liu, J. and Sun, Z. and Kamilov, U. S.},
+  equal={2},
   booktitle={IEEE Int. Conf. Acoustics, Speech and Signal Process. (ICASSP)},
   title={Robustness of Deep Equilibrium Architectures to Changes in the Measurement Model},
   year={2023},
@@ -881,6 +902,7 @@
 @inproceedings{Gan.etal2023b,
   bibtex_show={true},
   author={Gan, W. and Gao, H. and Sun, Z. and Kamilov, U. S.},
+  equal={2},
   booktitle={IEEE Int. Conf. Acoustics, Speech and Signal Process. (ICASSP)},
   title={SINCO: A Novel structural regularizer for image compression using implicit neural representations},
   year={2023},
@@ -897,6 +919,7 @@
 @inproceedings{Liu.etal2022,
   bibtex_show={true},
   author={Liu, J. and Xu, X. and Gan, W. and Kamilov, U. S.},
+  equal={2},
   booktitle={Adv. Neural Information Processing Systems (NeurIPS)},
   title={Online Deep Equilibrium Learning for Regularization by Denoising},
   year={2022},
@@ -909,6 +932,7 @@
 @inproceedings{Shangguan.etal2022,
   bibtex_show={true},
   author={Shangguan, W. and Sun, Y. and Gan, W. and Kamilov, U. S.},
+  equal={2},
   booktitle={European Conference on Computer Vision (ECCV)},
   title={Learning Cross-Video Neural Representations for High-Quality Frame Interpolation},
   year={2022},
@@ -943,6 +967,7 @@
 @article{Liu.etal2022a,
   bibtex_show={true},
   author={Liu, R. and Sun, Y. and Zhu, J. and Tian, L. and Kamilov, U. S.},
+  equal={2},
   journal={Nat. Mach. Intell.},
   title={Recovery of Continuous 3D Refractive Index Maps from Discrete Intensity-Only Measurements using Neural Fields},
   volume={4},
@@ -1035,6 +1060,7 @@
 @inproceedings{AlShabili.etal2022,
   bibtex_show={true},
   author={Al-Shabili, A. H. and Xu, X. and Selesnick, I. and Kamilov, U. S.},
+  equal={2},
   booktitle={IEEE Int. Conf. Image Proc. (ICIP)},
   title={Bregman Plug-and-Play Priors},
   year={2022},
@@ -1092,6 +1118,7 @@
 @article{Sun.etal2021b,
   bibtex_show={true},
   author={Sun, Y. and Wu, Z. and Xu, X. and Wohlberg, B. and Kamilov, U. S.},
+  equal={3},
   journal={IEEE Trans. Comput. Imag.},
   title={Scalable Plug-and-Play ADMM with Convergence Guarantees},
   volume={7},
@@ -1241,6 +1268,7 @@
 @article{Sun.etal2020,
   bibtex_show={true},
   author={Sun, Y. and Liu, J. and Kamilov, U. S.},
+  equal={2},
   journal={IEEE Trans. Comput. Imag.},
   title={Block Coordinate Regularization by Denoising},
   volume={6},
@@ -1317,6 +1345,7 @@
 @inproceedings{Sun.etal2019,
   bibtex_show={true},
   author={Sun, Y. and Liu, J. and Kamilov, U. S.},
+  equal={2},
   booktitle={Adv. Neural Information Processing Systems (NeurIPS)},
   title={Block Coordinate Regularization by Denoising},
   pages={382--392},

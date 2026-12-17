@@ -15,6 +15,7 @@ const SITE_ONLY_FIELDS = new Set([
 	"html",
 	"arxiv",
 	"category",
+	"equal",
 ]);
 
 // Thesis entry types; they get a fixed badge instead of a venue from venues.yml.
@@ -120,6 +121,7 @@ export function bibtexLoader({ file, venuesFile }: { file: string; venuesFile: s
 							order,
 							title: f.title,
 							authors: (f.author ?? []).map(formatName),
+							equal: f.equal,
 							abbr: f.abbr,
 							venue: f.journal ?? f.booktitle,
 							volume: f.volume ?? f.vol,

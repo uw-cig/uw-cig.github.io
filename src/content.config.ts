@@ -261,6 +261,8 @@ const papers = defineCollection({
 		order: z.number().int(),
 		title: z.string().min(1),
 		authors: z.array(z.string()).min(1),
+		// equal={N}: the first N authors contributed equally. Checked and made a number below.
+		equal: optionalText,
 		abbr: optionalText,
 		venue: optionalText,
 		volume: optionalText,
@@ -281,7 +283,19 @@ const papers = defineCollection({
 		website: z.url().optional(),
 		category: z.enum(["journal", "selective", "conference"]).optional(),
 		bibtex: z.string(),
-	}),
+	})
+		.superRefine((p, ctx) => {
+			if (p.equal === undefined) return;
+			const n = Number(p.equal);
+			if (!/^\d+$/.test(p.equal.trim()) || n < 2 || n > p.authors.length) {
+				ctx.addIssue({
+					code: "custom",
+					path: ["equal"],
+					message: `${PAPERS_FILE}, ${p.key}: "equal" must be a whole number from 2 to the number of authors (${p.authors.length}), got "${p.equal}"`,
+				});
+			}
+		})
+		.transform((p) => ({ ...p, equal: p.equal === undefined ? undefined : Number(p.equal) })),
 });
 
 // "2027-01-04" or "2027-01-04 08:00:00-0400". The date and time are kept as

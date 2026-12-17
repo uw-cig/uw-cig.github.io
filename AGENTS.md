@@ -12,7 +12,7 @@ Website for the Computational Imaging Group (CIG) at UW–Madison. Built with As
 | `src/data/team.yml` | PI, postdocs, PhD students and alumni (`team` collection). Photos are in `public/images/team/`. |
 | `src/data/students.yml` | BS/MS student researchers. Terms look like "Fall 2026", and `mentor` must match a name in team.yml. |
 | `src/data/visitors.yml` | Visiting PhD students, visiting students and interns (`visitors` collection): name, type (`phd`/`student`/`intern`), affiliation, optional country, start/end years, optional website. |
-| `src/data/papers.bib` | Publications, parsed by `src/loaders/bibtex.ts` (al-folio-style fields: `abbr`, `arxiv`, `pdf`, `code`, `award`, …). |
+| `src/data/papers.bib` | Publications, parsed by `src/loaders/bibtex.ts` (al-folio-style fields: `abbr`, `arxiv`, `pdf`, `code`, `award`, …). Optional `equal={N}`: the first N authors contributed equally, so `PaperEntry` puts an asterisk after their names and adds a muted "* Equal contribution" line; it is left out of the copyable BibTeX. The comment at the top of the file documents site-only fields. |
 | `src/data/venues.yml` | Keyed by BibTeX `abbr`: venue URL, badge color, `selective` flag. |
 | `src/data/group-photo.yml` | Team-page banner: photo (in `src/assets/group/`), alt, caption, crop position. |
 | `src/content/teaching/*.md` | al-folio course files (`teaching` collection): title, course code, institution, description, year, semester, optional links. |
