@@ -10,6 +10,12 @@ interface Props {
 const { item } = Astro.props;
 const full = isFullPost(item);
 const Content = full ? undefined : (await render(item)).Content;
+
+// The last word and the arrow are kept together so a wrapping title never leaves the arrow alone.
+const title = item.data.title?.trim() ?? "";
+const split = title.lastIndexOf(" ");
+const titleHead = split === -1 ? "" : title.slice(0, split + 1);
+const titleLast = title.slice(split + 1);
 ---
 
 <li class="grid gap-x-5 sm:grid-cols-[7rem_1fr]">
@@ -18,8 +24,18 @@ const Content = full ? undefined : (await render(item)).Content;
 	</time>
 	{
 		full ? (
-			<a href={newsUrl(item)} class="font-medium hover:text-accent hover:underline">
-				{item.data.title}
+			<a href={newsUrl(item)} class="group font-medium hover:text-accent hover:underline">
+				{titleHead}
+				<span class="whitespace-nowrap">
+					{titleLast}
+					{/* inline-block: the link's underline does not reach it, and it can be moved. */}
+					<span
+						aria-hidden="true"
+						class="ml-1 inline-block text-accent transition-transform duration-150 motion-safe:group-hover:translate-x-0.5"
+					>
+						→
+					</span>
+				</span>
 			</a>
 		) : (
 			Content && (
