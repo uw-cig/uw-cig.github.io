@@ -140,6 +140,10 @@
   url: https://www.nature.com/ncomms/
   color: "#1F257F"
 
+"Sci Adv":
+  url: https://www.science.org/journal/sciadv
+  color: "#1F257F"
+
 "JMBBM":
   url: https://www.sciencedirect.com/journal/journal-of-the-mechanical-behavior-of-biomedical-materials
   color: "#1F257F"
